@@ -161,10 +161,11 @@ python inference.py
 ## 🌟 Citation
 If you find our work useful, please cite:
 ```bibtex
-@article{peng2025forensicssam,
-  title={ForensicsSAM: Toward Robust and Unified Image Forgery Detection and Localization Resisting to Adversarial Attack},
-  author={Peng, Rongxuan and Tan, Shunquan and Kong, Chenqi and Luo, Anwei and Kot, Alex C and Huang, Jiwu},
-  journal={arXiv preprint arXiv:2508.07402},
-  year={2025}
+@inproceedings{peng2026poster,
+  title={POSTER: ForensicsSAM: Conditional Feature Correction for Adversarially Robust Image Forgery Detection and Localization},
+  author={Peng, Rongxuan and Tan, Shunquan and Mo, Xianbo and Chen, Changsheng and Kot, Alex C and Huang, Jiwu},
+  booktitle={Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security},
+  pages={7459--7461},
+  year={2026}
 }
 ```
